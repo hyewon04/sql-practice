@@ -1,0 +1,2 @@
+SELECT COALESCE(NULL, NULL, 100, 200) as result
+  FROM dual;
