@@ -1,0 +1,14 @@
+INSERT INTO year_month VALUES ('2026',1 );
+INSERT INTO year_month VALUES ('2026',2 );
+INSERT INTO year_month VALUES ('2026',3 );
+INSERT INTO year_month VALUES ('2026',4 );
+INSERT INTO year_month VALUES ('2026',5 );
+INSERT INTO year_month VALUES ('2026',6 );
+INSERT INTO year_month VALUES ('2026',7 );
+INSERT INTO year_month VALUES ('2026',8 );
+INSERT INTO year_month VALUES ('2026',9 );
+INSERT INTO year_month VALUES ('2026',10);
+INSERT INTO year_month VALUES ('2026',11);
+INSERT INTO year_month VALUES ('2026',12);
+COMMIT;
+SELECT * FROM year_month;
