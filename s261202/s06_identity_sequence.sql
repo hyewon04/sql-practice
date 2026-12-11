@@ -1,0 +1,22 @@
+--
+CREATE TABLE COMMENT_TEST(
+    COMMENT_ID NUMBER(8)
+     generated always AS identity(
+        START WITH 1
+        INCREMENT BY 1
+        CACHE 20
+     ),
+     CONTENTS nvarchar2(1000) NOT NULL,
+     REG_DET DATE DEFAULT SYSDATE,
+     constraint PK_COMMENT_TEST primary KEY(COMMENT_ID)
+);
+
+-- 데이터 INSERT
+INSERT INTO COMMENT_TEST (CONTENTS) VALUES ( '첫 번째 댓글1');
+INSERT INTO COMMENT_TEST (CONTENTS) VALUES ( '두 번째 댓글2');
+COMMIT;
+
+SELECT COMMENT_ID,
+       CONTENTS,
+       REG_DET
+  FROM COMMENT_TEST;
