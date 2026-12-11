@@ -1,0 +1,4 @@
+ALTER TABLE emp_alter
+ADD (
+    STATUS VARCHAR2(1) DEFAULT 'Y'NOT NULL
+);

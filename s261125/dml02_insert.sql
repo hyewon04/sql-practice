@@ -1,0 +1,3 @@
+-- INSERT INTO dept_dml
+-- VALUES (50, 'DEVELOPMENT', 'SEOUL');
+COMMIT;

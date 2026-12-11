@@ -1,0 +1,2 @@
+ALTER TABLE emp_alter
+MODIFY ename VARCHAR2(100 BYTE);

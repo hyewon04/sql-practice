@@ -1,0 +1,2 @@
+ALTER TABLE emp_alter
+MODIFY sal NUMBER(12,2);
